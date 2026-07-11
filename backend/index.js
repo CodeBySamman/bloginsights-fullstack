@@ -3,12 +3,15 @@ import  express from 'express'
 import authRoutes from './routes/auth.js'
  import blogRoutes from './routes/blogs.js'
 import cors from 'cors';
+import dotenv from "dotenv";
+
+dotenv.config({ path: './backend/.env' })
 
  connectToMongoDB()
 
 const app = express()
-
-const port = process.env.PORT
+app.use(express.json());
+const port = process.env.PORT || 5010
 
 
 

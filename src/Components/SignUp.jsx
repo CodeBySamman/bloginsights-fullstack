@@ -6,7 +6,7 @@ import Swal from 'sweetalert2'
 const Signup = () => {
   let navigate = useNavigate();
   const host = import.meta.env.VITE_API_URL
-
+  console.log("HOST =", host);
   const {
     register,
     watch,
