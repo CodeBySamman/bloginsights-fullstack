@@ -42,7 +42,13 @@ const Login = () => {
         }, 50);
 
       } else {
-        alert(json.error || "Login Failed");
+        Swal.fire({
+          icon: "error",
+          title: "Error!",
+          text: "Login Failed.",
+          showConfirmButton: false,
+          timer: 1300,
+        });
       }
     } catch (error) {
       console.log(error)

@@ -46,7 +46,13 @@ const Signup = () => {
         }, 50);
 
       } else {
-        alert(json.error || "signup Failed");
+          Swal.fire({
+                icon: "error",
+                title: "Error!",
+                text: "signup Failed.",
+                showConfirmButton: false,
+                timer: 1300,
+              });
       }
 
     } catch (error) {
