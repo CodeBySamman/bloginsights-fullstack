@@ -24,17 +24,19 @@ const BlogItem = ({ item, update }) => {
       <div className="p-5 flex flex-col gap-3">
 
         {/* Category */}
-        <div className="flex gap-4 items-center">
-
+        <div className="flex items-center gap-2">
           <h2 className="text-sm font-bold">Category:</h2>
 
-          <div className="flex  items-center gap-8 ">
-            <span className=" text-xs font-bold text-indigo-600 uppercase">
-              {item.category}
-            </span>
-            <Link to={`/blogs/${item.category}`} className="bg-black text-white text-sm font-bold px-2 py-[1px] rounded-sm">All</Link>
-          </div>
+          <span className="text-xs font-bold text-indigo-600 uppercase">
+            {item.category}
+          </span>
 
+          <Link
+            to={`/blogs/${item.category}`}
+            className="bg-black text-white text-xs px-2 py-1 rounded"
+          >
+            All
+          </Link>
         </div>
 
         {/* Title */}
@@ -47,15 +49,15 @@ const BlogItem = ({ item, update }) => {
         </div>
 
         {/* Content preview */}
- <div className="flex gap-4 items-start">
-  <h2 className="text-sm font-bold shrink-0">
-    Content:
-  </h2>
+        <div className="flex gap-4 items-start">
+          <h2 className="text-sm font-bold shrink-0">
+            Content:
+          </h2>
 
-  <p className="text-sm text-gray-500 line-clamp-2 break-words">
-    {item.content}
-  </p>
-</div>
+          <p className="text-sm text-gray-500 line-clamp-2 break-words">
+            {item.content}
+          </p>
+        </div>
 
 
         {/* Author + Date */}
