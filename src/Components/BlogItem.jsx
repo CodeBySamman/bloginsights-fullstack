@@ -38,7 +38,7 @@ const BlogItem = ({ item, update }) => {
         </div>
 
         {/* Title */}
-        <div className="flex gap-4 items-center">
+        <div className="flex gap-4 items-start">
 
           <h2 className="text-sm font-bold">Title:</h2>
 
