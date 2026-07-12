@@ -14,7 +14,7 @@ let navigate = useNavigate();
   useEffect(() => {
     if (localStorage.getItem("token")) {
       setBlogs([]);
-      getallblogs()
+      getdraftblog()
     }
     else {
       navigate("/login")

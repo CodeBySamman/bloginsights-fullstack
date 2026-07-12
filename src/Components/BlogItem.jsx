@@ -24,41 +24,43 @@ const BlogItem = ({ item, update }) => {
       <div className="p-5 flex flex-col gap-3">
 
         {/* Category */}
-        <div className="flex gap-4 ">
+        <div className="flex gap-4 items-center">
 
           <h2 className="text-sm font-bold">Category:</h2>
 
           <div className="flex  items-center gap-8 ">
-            <span className=" text-sm font-medium text-indigo-600 uppercase">
+            <span className=" text-xs font-bold text-indigo-600 uppercase">
               {item.category}
             </span>
-            <Link to={`/blogs/${item.category}`} className="bg-black text-white px-1 py-0.5 rounded-sm">All</Link>
+            <Link to={`/blogs/${item.category}`} className="bg-black text-white text-sm font-bold px-2 py-[1px] rounded-sm">All</Link>
           </div>
 
         </div>
 
         {/* Title */}
-        <div className="flex gap-4">
+        <div className="flex gap-4 items-center">
 
           <h2 className="text-sm font-bold">Title:</h2>
 
-          <h2 className="text-xs font-medium">{item.title}</h2>
+          <h2 className="text-sm font-medium">{item.title}</h2>
 
         </div>
 
         {/* Content preview */}
-        <div className="flex gap-4">
-          <h2 className="text-sm font-bold">Content:</h2>
+ <div className="flex gap-4 items-start">
+  <h2 className="text-sm font-bold shrink-0">
+    Content:
+  </h2>
 
-          <p className="text-sm text-gray-500 line-clamp-2">
-            {item.content}
-          </p>
-        </div>
+  <p className="text-sm text-gray-500 line-clamp-2 break-words">
+    {item.content}
+  </p>
+</div>
 
 
         {/* Author + Date */}
         <div className="flex items-center justify-between text-sm">
-          <div className="flex gap-4">
+          <div className="flex gap-4 items-center">
             <h2 className="text-sm font-bold text-black">Author:</h2>
             <span className="text-sm text-gray-500 line-clamp-2">{item.author}</span>
 
@@ -69,7 +71,7 @@ const BlogItem = ({ item, update }) => {
         </div>
 
         {/* Slug */}
-        <div className="flex gap-4">
+        <div className="flex gap-4 items-center">
           <h2 className="text-sm font-bold">Slug:</h2>
           <span className="text-sm text-gray-500 line-clamp-2">
             {item.slug}
@@ -78,7 +80,7 @@ const BlogItem = ({ item, update }) => {
 
 
         {/* Views */}
-        <div className="flex gap-4">
+        <div className="flex gap-4 items-center">
           <h2 className="text-sm font-bold">Views:</h2>
           <span className="text-sm text-gray-500 line-clamp-2">
             {item.views}
@@ -87,7 +89,7 @@ const BlogItem = ({ item, update }) => {
         </div>
 
         {/* Button */}
-        <div className="flex justify-between mt-3">
+        <div className="flex justify-between items-center mt-3">
           <div>
             <Link to={`/blog/${item.slug}`} className="mt-2  bg-gray-800 text-white py-2 px-2 rounded-xl hover:bg-gray-950 transition">
               Read More

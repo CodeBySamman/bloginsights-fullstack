@@ -95,16 +95,16 @@ const Navbar = () => {
       {open && (
         <div className="md:hidden border border-white/10 bg-slate-950/95 backdrop-blur-xl">
 
-          <div className="flex flex-col bg-amber-700 gap-5 px-6 py-6">
+          <div className="flex flex-col bg-slate-900 gap-5 px-6 py-6">
 
-            <Link to="/" className={`${location.pathname === "/" ? "text-white" : "text-gray-300"} text-2xl `}>
+            <Link to="/" className={`${location.pathname === "/" ? "text-white" : "text-gray-400"} text-2xl `}>
               Home
             </Link>
 
-            <Link to="/about" className={`${location.pathname === "/about" ? "text-white" : "text-gray-300"} text-2xl`}>
+            <Link to="/about" className={`${location.pathname === "/about" ? "text-white" : "text-gray-400"} text-2xl`}>
               About
             </Link>
-            <Link to="/drafts" className={`${location.pathname === "/drafts" ? "text-white" : "text-gray-300"} text-2xl`}>
+            <Link to="/drafts" className={`${location.pathname === "/drafts" ? "text-white" : "text-gray-400"} text-2xl`}>
               Drafts </Link>
 
             <div className="pt-4 flex flex-col gap-3 text-center">
