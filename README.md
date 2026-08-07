@@ -93,5 +93,3 @@ http://localhost:5000
 ## 👨‍💻 Author
 
 **Samman Shaehzadi**
-
-- GitHub: https://github.com/CodeBySamman
