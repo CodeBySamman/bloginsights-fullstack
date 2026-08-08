@@ -65,7 +65,7 @@ let navigate = useNavigate();
 
 
     <>
-      <div className="flex items-center justify-center bg-gray-100">
+      <div className="flex items-center mt-8 justify-center bg-gray-100">
 
         {/* MODAL */}
         {openModal && (
@@ -267,13 +267,16 @@ let navigate = useNavigate();
       <div>
 
           {/* Fetch all draft blogs */}
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 py-2 px-6">
+
         {Array.isArray(blogs) && blogs.length > 0 ? (
           blogs.map((item) =>
             <BlogItem item={item} key={item._id} update={update} />)
         ) : (
-          <p>No blogs to display</p>
+          <p className='text-5xl font-bold'>No blogs to display</p>
         )
         }
+        </div>
       </div>
     </>
   );
